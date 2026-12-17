@@ -1,1 +1,1 @@
-# CanvasApp
+# ai-canvas-studio
